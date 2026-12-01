@@ -1,0 +1,26 @@
+
+# Local database configuration
+config/db_connection.php
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code local settings
+.vscode/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+
+# Private database backups
+database/backups/
