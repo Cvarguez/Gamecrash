@@ -325,10 +325,65 @@ if (!isAdmin($conn)) {
 
 </div>
 
+
+<section class="admin-purchases-section">
+
+    <h2>Purchase History</h2>
+
+    <p>View and filter customer purchases.</p>
+
+    <div class="purchase-filters">
+
+        <input
+            type="text"
+            id="purchase-search"
+            placeholder="Search customer..."
+        >
+
+        <select id="purchase-game-filter">
+            <option value="">All Games</option>
+        </select>
+
+        <button
+            type="button"
+            id="refresh-purchases"
+        >
+            Refresh
+        </button>
+
+    </div>
+
+    <p id="purchase-count"></p>
+    <p id="purchase-history-message"></p>
+
+    <div class="purchase-table-wrapper">
+
+        <table class="admin-table purchase-history-table">
+
+            <thead>
+                <tr>
+                    <th>Purchase ID</th>
+                    <th>Customer</th>
+                    <th>Game</th>
+                    <th>Price Paid</th>
+                    <th>Purchase Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="admin-purchases"></tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
     </main>
 
     <script src="js/admin.js"></script>
 <script src="js/admin_categories.js"></script>
+<script src="js/admin_purchases.js"></script>
 
 </body>
 </html>

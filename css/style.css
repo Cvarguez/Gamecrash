@@ -785,3 +785,85 @@ nav .admin-link {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* Administrator Purchase History */
+
+.admin-purchases-section {
+    background: #191f2b;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 30px;
+}
+
+.admin-purchases-section h2 {
+    margin-top: 0;
+}
+
+.admin-purchases-section p {
+    color: #b0b8c5;
+}
+
+.purchase-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.purchase-filters input,
+.purchase-filters select {
+    background: #10141c;
+    color: white;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 15px;
+}
+
+.purchase-filters input {
+    flex: 1;
+    min-width: 200px;
+}
+
+#refresh-purchases {
+    background: #60a5fa;
+    color: #10141c;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#refresh-purchases:hover {
+    background: #93c5fd;
+}
+
+.purchase-table-wrapper {
+    overflow-x: auto;
+}
+
+.purchase-history-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.purchase-history-table th,
+.purchase-history-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #374151;
+}
+
+.purchase-history-table th {
+    color: #60a5fa;
+}
+
+.purchase-history-table tr:hover {
+    background: #222b39;
+}
+
+#purchase-count {
+    font-size: 14px;
+}
